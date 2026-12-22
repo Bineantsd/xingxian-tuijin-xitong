@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000" role="img" aria-labelledby="title desc">
+  <title id="title">XX-D02　Q4 概念总装图　C1</title>
+  <desc id="desc">从舱底向上观察，01 号在右上，02 号在左上，03 号在左下，04 号在右下。每处机位各对应一台 M1，四台共用承力架与外壳。</desc>
+  <style>
+    text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;font-size:22px;fill:#193243}
+    .heading{font-size:34px;font-weight:700}
+    .small{font-size:18px;fill:#526878}
+    .code{font:bold 20px Consolas,monospace;letter-spacing:1px;fill:#40596a}
+    .strong{font-weight:700}
+    .box{fill:#f2f6f8;stroke:#bacad4;stroke-width:2}
+    .link{stroke:#718897;stroke-width:2.5;fill:none;stroke-linejoin:round;stroke-linecap:round}
+    .shared{fill:#fff;font-weight:700;font-size:25px}
+    .oxygen{fill:#116da2}
+    .fuel{fill:#b34716}
+    .cool{fill:#007d7e}
+  </style>
+  <rect width="1440" height="1000" fill="#fff"/>
+  <path d="M54 37h10v47H54z" fill="#df5427"/>
+  <text x="84" y="73" class="heading">Q4 概念总装图</text>
+  <text x="1386" y="51" text-anchor="end" class="code">XX-D02　/　C1</text>
+  <text x="1386" y="82" text-anchor="end" class="small">星弦推进系统　·　概念示意</text>
+  <path d="M54 108H1386M54 910H1386" stroke="#b3c3cd" stroke-width="2"/>
+  <rect x="54" y="134" width="690" height="62" rx="10" fill="#193243"/>
+  <text x="78" y="174" class="shared">XX-000  Q4 四机推进舱</text>
+  <text x="719" y="174" text-anchor="end" style="fill:#fff;font-size:20px">舱底视角　/　向上看</text>
+  <text x="1386" y="174" text-anchor="end" class="small">每套 Q4 使用 4 台 M1，共用一套承力架与外壳。</text>
+  <g id="structure">
+    <circle cx="399" cy="520" r="290" fill="#ebf2f6" stroke="#7b93a3" stroke-width="17"/>
+    <circle cx="399" cy="520" r="255" fill="#f8fbfc" stroke="#284a60" stroke-width="20"/>
+    <path d="M399 254V786M133 520H420M510 520H665" class="link" stroke-dasharray="9 10"/>
+    <circle cx="399" cy="520" r="21" fill="#fff"/>
+    <path d="M384 520H414M399 505V535" stroke="#008889" stroke-width="4" stroke-linecap="round"/>
+    <text x="429" y="527" class="small">布局中心</text>
+  </g>
+  <g id="station-02" transform="translate(280 401)" text-anchor="middle">
+    <circle r="95" fill="#fff" stroke="#cf5524" stroke-width="4"/>
+    <circle r="83" fill="none" stroke="#f2cfb9" stroke-width="2"/>
+    <text y="-22" class="small">机位</text>
+    <text y="22" style="font-size:41px;font-weight:bold;fill:#b34716">02</text>
+    <text y="53" class="code">XX-100</text>
+  </g>
+  <g id="station-01" transform="translate(518 401)" text-anchor="middle">
+    <circle r="95" fill="#fff" stroke="#cf5524" stroke-width="4"/>
+    <circle r="83" fill="none" stroke="#f2cfb9" stroke-width="2"/>
+    <text y="-22" class="small">机位</text>
+    <text y="22" style="font-size:41px;font-weight:bold;fill:#b34716">01</text>
+    <text y="53" class="code">XX-100</text>
+  </g>
+  <g id="station-03" transform="translate(280 639)" text-anchor="middle">
+    <circle r="95" fill="#fff" stroke="#cf5524" stroke-width="4"/>
+    <circle r="83" fill="none" stroke="#f2cfb9" stroke-width="2"/>
+    <text y="-22" class="small">机位</text>
+    <text y="22" style="font-size:41px;font-weight:bold;fill:#b34716">03</text>
+    <text y="53" class="code">XX-100</text>
+  </g>
+  <g id="station-04" transform="translate(518 639)" text-anchor="middle">
+    <circle r="95" fill="#fff" stroke="#cf5524" stroke-width="4"/>
+    <circle r="83" fill="none" stroke="#f2cfb9" stroke-width="2"/>
+    <text y="-22" class="small">机位</text>
+    <text y="22" style="font-size:41px;font-weight:bold;fill:#b34716">04</text>
+    <text y="53" class="code">XX-100</text>
+  </g>
+  <g class="link">
+    <path d="M590 302H806"/>
+    <path d="M639 434H806"/>
+    <path d="M600 590H806"/>
+    <path d="M608 704H806" stroke-dasharray="6 7"/>
+  </g>
+  <circle cx="590" cy="302" r="6" fill="#fff" stroke="#587387" stroke-width="3"/>
+  <circle cx="639" cy="434" r="6" fill="#fff" stroke="#284a60" stroke-width="3"/>
+  <circle cx="600" cy="590" r="6" fill="#fff" stroke="#cf5524" stroke-width="3"/>
+  <path d="M608 704L576 683" class="link" stroke-dasharray="6 7"/>
+  <circle cx="576" cy="683" r="5" fill="#40596a"/>
+  <g transform="translate(806 240)">
+    <rect width="580" height="124" rx="11" class="box"/>
+    <text x="28" y="48" class="strong">XX-210  推进舱外壳</text>
+    <text x="548" y="48" text-anchor="end" class="code">× 1</text>
+    <text x="28" y="87" class="small">浅色外环表示推进舱的外轮廓，四台单机共用。</text>
+  </g>
+  <g transform="translate(806 380)">
+    <rect width="580" height="124" rx="11" class="box"/>
+    <text x="28" y="48" class="strong">XX-200  环形承力架</text>
+    <text x="548" y="48" text-anchor="end" class="code">× 1</text>
+    <text x="28" y="87" class="small">深色内环示意四个机位共用的支撑结构。</text>
+  </g>
+  <g transform="translate(806 520)">
+    <rect width="580" height="124" rx="11" fill="#fff6ef" stroke="#e4baa1" stroke-width="2"/>
+    <text x="28" y="48" class="strong">XX-100  M1 主发动机</text>
+    <text x="548" y="48" text-anchor="end" class="code fuel">× 4</text>
+    <text x="28" y="87" class="small">每个橙色圆环对应一台 M1，单机部件见 XX-D01。</text>
+  </g>
+  <g transform="translate(806 660)">
+    <rect width="580" height="143" rx="11" fill="#fff" stroke="#90a6b6" stroke-dasharray="7 6" stroke-width="2"/>
+    <text x="28" y="46" class="strong">XX-220  单机机位</text>
+    <text x="548" y="46" text-anchor="end" class="code">01 — 04</text>
+    <text x="28" y="87" class="small">四处机位仅用于标识位置，不计入物料数量。</text>
+    <text x="28" y="117" class="small">机位号对应三维演示中的单机选择按钮。</text>
+  </g>
+  <path d="M54 837H1386" stroke="#d9e3e8"/>
+  <text x="54" y="880" class="small">方向核对　　右上 01　　左上 02　　左下 03　　右下 04</text>
+  <text x="1386" y="880" text-anchor="end" class="small">仅示布局与共用关系，未定义比例、间距或安装接口。</text>
+  <text x="54" y="957" class="small">依据　星弦.html 中的 Q4 舱底视角及四机布局</text>
+  <text x="1386" y="957" text-anchor="end" class="small">XX-D02　·　版本 C1　·　无尺寸，不用于采购、加工或装配</text>
+</svg>
